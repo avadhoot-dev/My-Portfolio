@@ -1,0 +1,1248 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avadhoot Shriwant</title>
+    <meta
+      name="description"
+      content="Portfolio of Avadhoot, a Computer Engineering student focused on backend development, REST APIs, relational databases, and practical software engineering."
+    />
+    <meta name="author" content="Avadhoot" />
+    <meta
+      property="og:title"
+      content="Avadhoot — Backend Developer Portfolio"
+    />
+    <meta
+      property="og:description"
+      content="Computer Engineering student focused on backend development, REST APIs, and database systems."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="color-scheme" content="dark light" />
+
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+    <!-- Typography: Plus Jakarta Sans (Display), DM Sans (Body), JetBrains Mono (Code) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navigation Header -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="Avadhoot Home">
+          <svg
+            class="brand-icon"
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+            <line x1="14" y1="4" x2="10" y2="20"></line>
+          </svg>
+          <span>Avadhoot</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link is-active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-button theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to light mode"
+            aria-pressed="false"
+            title="Toggle color theme"
+          >
+            <svg
+              class="icon-sun"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+            <svg
+              class="icon-moon"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+
+          <a
+            href="./assets/Avadhoot_Resume.pdf"
+            download="Avadhoot_Resume.pdf"
+            class="button button-header"
+            data-link="resume"
+          >
+            <svg
+              class="button-accent-icon"
+              width="15"
+              height="15"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Resume</span>
+          </a>
+
+          <button
+            type="button"
+            class="icon-button mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg
+              class="icon-menu"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+            <svg
+              class="icon-close"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav
+        class="mobile-nav"
+        id="mobile-nav"
+        aria-label="Mobile navigation"
+        hidden
+      >
+        <div class="container mobile-nav-inner">
+          <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link nav-link">Home</a></li>
+            <li><a href="#about" class="mobile-nav-link nav-link">About</a></li>
+            <li>
+              <a href="#skills" class="mobile-nav-link nav-link">Skills</a>
+            </li>
+            <li>
+              <a href="#projects" class="mobile-nav-link nav-link">Projects</a>
+            </li>
+            <li>
+              <a href="#contact" class="mobile-nav-link nav-link">Contact</a>
+            </li>
+          </ul>
+          <a
+            href="./assets/Avadhoot_Resume.pdf"
+            download="Avadhoot_Resume.pdf"
+            class="button button-primary mobile-resume-btn"
+            data-link="resume"
+          >
+            Download Resume
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero section" id="home" aria-labelledby="hero-headline">
+        <!-- Subtle Atmospheric Grid & Geometric Trace Backdrop -->
+        <div class="hero-backdrop" aria-hidden="true">
+          <div class="hero-grid-pattern"></div>
+          <div class="hero-orb hero-orb-right"></div>
+          <div class="hero-orb hero-orb-bottom"></div>
+          <svg
+            class="hero-traces"
+            viewBox="0 0 1440 760"
+            fill="none"
+            preserveAspectRatio="xMidYMid slice"
+          >
+            <path
+              d="M930 230 L1070 90 Q1090 70 1120 70 L1440 70"
+              stroke="url(#trace-grad-1)"
+              stroke-width="1.25"
+            />
+            <path
+              d="M520 760 L610 660 Q630 638 660 638 L1040 638"
+              stroke="url(#trace-grad-2)"
+              stroke-width="1.25"
+            />
+            <defs>
+              <linearGradient
+                id="trace-grad-1"
+                x1="930"
+                y1="230"
+                x2="1440"
+                y2="70"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop stop-color="#3B82F6" stop-opacity="0" />
+                <stop offset="0.45" stop-color="#3B82F6" stop-opacity="0.35" />
+                <stop offset="1" stop-color="#3B82F6" stop-opacity="0.06" />
+              </linearGradient>
+              <linearGradient
+                id="trace-grad-2"
+                x1="520"
+                y1="760"
+                x2="1040"
+                y2="638"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop stop-color="#3B82F6" stop-opacity="0" />
+                <stop offset="0.5" stop-color="#3B82F6" stop-opacity="0.38" />
+                <stop offset="1" stop-color="#3B82F6" stop-opacity="0" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="hero-intro-tag">Hello, I'm</span>
+            <p class="hero-name-display">Avadhoot</p>
+            <h1 class="hero-headline" id="hero-headline">
+              Building the logic behind the
+              <span class="headline-accent">web.</span>
+            </h1>
+            <p class="hero-description">
+              A Computer Engineering student passionate about backend
+              development, REST APIs, relational databases, and building
+              practical software solutions.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="button button-primary button-glow">
+                <span>View Projects</span>
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="button button-secondary">Contact Me</a>
+            </div>
+
+            <div class="hero-social" aria-label="Social profiles">
+              <a
+                href="https://github.com/avadhoot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                aria-label="GitHub Profile"
+                data-link="github"
+              >
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span class="sr-only">GitHub</span>
+              </a>
+              <span class="social-divider" aria-hidden="true"></span>
+              <a
+                href="https://linkedin.com/in/avadhoot"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-icon-link"
+                aria-label="LinkedIn Profile"
+                data-link="linkedin"
+              >
+                <svg
+                  width="21"
+                  height="21"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                  />
+                </svg>
+                <span class="sr-only">LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Luminous Interactive REST API Terminal Preview -->
+          <div class="hero-visual">
+            <div class="terminal-shell">
+              <div class="terminal-glow" aria-hidden="true"></div>
+              <div
+                class="terminal-card"
+                aria-label="Interactive REST API preview"
+              >
+                <div class="terminal-chrome">
+                  <div class="terminal-controls" aria-hidden="true">
+                    <span class="ctrl-dot ctrl-red"></span>
+                    <span class="ctrl-dot ctrl-amber"></span>
+                    <span class="ctrl-dot ctrl-green"></span>
+                  </div>
+                  <div class="terminal-window-title">
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <polyline points="4 17 10 11 4 5"></polyline>
+                      <line x1="12" y1="19" x2="20" y2="19"></line>
+                    </svg>
+                    <span>REST API Preview</span>
+                  </div>
+                </div>
+
+                <div class="terminal-toolbar">
+                  <div class="terminal-endpoint-row">
+                    <span class="http-method-badge">GET</span>
+                    <span class="http-path" id="terminal-path"
+                      >/api/v1/products</span
+                    >
+                  </div>
+                  <button
+                    type="button"
+                    class="terminal-copy-btn"
+                    id="terminal-copy"
+                    aria-label="Copy JSON response"
+                    title="Copy JSON response"
+                  >
+                    <svg
+                      class="copy-icon"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <rect
+                        width="14"
+                        height="14"
+                        x="8"
+                        y="8"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <path
+                        d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+                      ></path>
+                    </svg>
+                    <span class="copy-label">Copy</span>
+                  </button>
+                </div>
+
+                <div class="terminal-status-bar">
+                  <div class="terminal-status">
+                    <svg
+                      class="status-check"
+                      width="15"
+                      height="15"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <path d="m9 12 2 2 4-4"></path>
+                    </svg>
+                    <span class="status-prefix">Status:</span>
+                    <span class="status-code">200 OK</span>
+                  </div>
+
+                  <div
+                    class="terminal-tabs"
+                    role="tablist"
+                    aria-label="Sample API endpoints"
+                  >
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-products"
+                      class="terminal-tab is-active"
+                      aria-selected="true"
+                      aria-controls="terminal-panel"
+                      data-endpoint="products"
+                    >
+                      /products
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-profile"
+                      class="terminal-tab"
+                      aria-selected="false"
+                      aria-controls="terminal-panel"
+                      data-endpoint="profile"
+                    >
+                      /profile
+                    </button>
+                    <button
+                      type="button"
+                      role="tab"
+                      id="tab-skills"
+                      class="terminal-tab"
+                      aria-selected="false"
+                      aria-controls="terminal-panel"
+                      data-endpoint="skills"
+                    >
+                      /skills
+                    </button>
+                  </div>
+                </div>
+
+                <div
+                  class="terminal-body"
+                  id="terminal-panel"
+                  role="tabpanel"
+                  aria-labelledby="tab-products"
+                >
+                  <pre class="terminal-pre"><code id="terminal-output">{
+  "success": true,
+  "data": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 55000
+    }
+  ]
+}</code></pre>
+                </div>
+                <div class="terminal-bottom-edge" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section (Redesigned: Bio Panel + 2x2 Interactive Focus Grid) -->
+      <section
+        class="section section-bordered"
+        id="about"
+        aria-labelledby="about-heading"
+      >
+        <div class="container" data-reveal>
+          <div class="section-header">
+            <p class="section-kicker">About Me</p>
+            <h2 class="section-title" id="about-heading">
+              Understanding how systems work behind the scenes.
+            </h2>
+          </div>
+
+          <div class="about-layout">
+            <article class="about-story-card spotlight-card">
+              <div class="about-story-content">
+                <p class="about-lead">
+                  I'm <strong class="text-highlight">Avadhoot</strong>, a
+                  Computer Engineering student focused on backend development
+                  and the logic powering modern software.
+                </p>
+                <p>
+                  Instead of stopping at what appears on screen, I enjoy digging
+                  into how applications handle requests, validate inputs,
+                  organize relational data, and stay reliable as features grow.
+                </p>
+                <p>
+                  Through my coursework and personal projects, I focus on
+                  building clean REST APIs, designing clear PostgreSQL and MySQL
+                  schemas, sharpening problem-solving fundamentals, and learning
+                  modern industry tools step by step.
+                </p>
+              </div>
+
+              <div class="about-meta-strip">
+                <div class="about-meta-item">
+                  <span class="about-meta-label">Discipline</span>
+                  <span class="about-meta-value">Computer Engineering</span>
+                </div>
+                <div class="about-meta-item">
+                  <span class="about-meta-label">Primary Focus</span>
+                  <span class="about-meta-value">Backend Development</span>
+                </div>
+                <div class="about-meta-item">
+                  <span class="about-meta-label">Core Interests</span>
+                  <span class="about-meta-value">APIs &amp; Databases</span>
+                </div>
+              </div>
+            </article>
+
+            <div class="about-pillars-grid">
+              <article class="pillar-card spotlight-card">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      width="20"
+                      height="8"
+                      x="2"
+                      y="2"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <rect
+                      width="20"
+                      height="8"
+                      x="2"
+                      y="14"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                    <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                  </svg>
+                </div>
+                <h3 class="pillar-title">Backend Architecture</h3>
+                <p class="pillar-desc">
+                  Structuring modular server logic, clean routing layers, and
+                  maintainable codebases.
+                </p>
+              </article>
+
+              <article class="pillar-card spotlight-card">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="pillar-title">REST API Development</h3>
+                <p class="pillar-desc">
+                  Crafting clear HTTP endpoints with predictable status codes
+                  and JSON contracts.
+                </p>
+              </article>
+
+              <article class="pillar-card spotlight-card">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                    <path d="M3 12A9 3 0 0 0 21 12"></path>
+                  </svg>
+                </div>
+                <h3 class="pillar-title">Database Design</h3>
+                <p class="pillar-desc">
+                  Designing normalized schemas and writing dependable SQL
+                  queries across relational databases.
+                </p>
+              </article>
+
+              <article class="pillar-card spotlight-card">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" x2="20" y1="19" y2="19"></line>
+                  </svg>
+                </div>
+                <h3 class="pillar-title">Problem-Solving</h3>
+                <p class="pillar-desc">
+                  Breaking down complex tasks with core CS fundamentals and
+                  modern developer workflows.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Skills Section -->
+      <section
+        class="section section-bordered"
+        id="skills"
+        aria-labelledby="skills-heading"
+      >
+        <div class="container" data-reveal>
+          <div class="section-header">
+            <p class="section-kicker">Stack &amp; Tooling</p>
+            <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+            <p class="section-subtitle">
+              Languages, backend technologies, databases, and tools I use to
+              build software.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <article class="skill-card spotlight-card">
+              <div class="skill-card-head">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <h3 class="skill-category">Programming Languages</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">JavaScript</li>
+                <li class="skill-item">Java</li>
+                <li class="skill-item">Python</li>
+                <li class="skill-item">SQL</li>
+              </ul>
+            </article>
+
+            <article class="skill-card spotlight-card">
+              <div class="skill-card-head">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      width="20"
+                      height="8"
+                      x="2"
+                      y="2"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <rect
+                      width="20"
+                      height="8"
+                      x="2"
+                      y="14"
+                      rx="2"
+                      ry="2"
+                    ></rect>
+                    <line x1="6" x2="6.01" y1="6" y2="6"></line>
+                    <line x1="6" x2="6.01" y1="18" y2="18"></line>
+                  </svg>
+                </div>
+                <h3 class="skill-category">Backend Development</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">Node.js</li>
+                <li class="skill-item">Express.js</li>
+                <li class="skill-item">REST APIs</li>
+              </ul>
+            </article>
+
+            <article class="skill-card spotlight-card">
+              <div class="skill-card-head">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                    <path d="M3 5V19A9 3 0 0 0 21 19V5"></path>
+                    <path d="M3 12A9 3 0 0 0 21 12"></path>
+                  </svg>
+                </div>
+                <h3 class="skill-category">Databases</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">PostgreSQL</li>
+                <li class="skill-item">MySQL</li>
+              </ul>
+            </article>
+
+            <article class="skill-card spotlight-card">
+              <div class="skill-card-head">
+                <div class="card-icon-box" aria-hidden="true">
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3 class="skill-category">Developer Tools</h3>
+              </div>
+              <ul class="skill-list">
+                <li class="skill-item">Git</li>
+                <li class="skill-item">GitHub</li>
+                <li class="skill-item">VS Code</li>
+                <li class="skill-item">Postman</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section
+        class="section section-bordered"
+        id="projects"
+        aria-labelledby="projects-heading"
+      >
+        <div class="container" data-reveal>
+          <div class="section-header">
+            <p class="section-kicker">Selected Work</p>
+            <h2 class="section-title" id="projects-heading">Projects</h2>
+            <p class="section-subtitle">
+              Practical software projects demonstrating API architecture,
+              database integration, and CLI engineering.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="project-card spotlight-card">
+              <div class="project-content">
+                <div class="project-top-row">
+                  <p class="project-type">Backend API</p>
+                  <span class="project-index" aria-hidden="true">01</span>
+                </div>
+                <h3 class="project-title">E-commerce Backend API</h3>
+                <p class="project-description">
+                  Backend-focused REST API built for managing product catalogs
+                  and categories with structured relational database
+                  integration.
+                </p>
+                <ul class="project-highlights">
+                  <li>RESTful endpoints for product and category management</li>
+                  <li>
+                    Relational schema and query integration with PostgreSQL
+                  </li>
+                  <li>
+                    Modular Express.js routing and clean response handling
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <p class="project-stack" aria-label="Technologies used">
+                  Node.js <span aria-hidden="true">·</span> Express.js
+                  <span aria-hidden="true">·</span> PostgreSQL
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/avadhoot/ecommerce-backend-api"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-secondary button-sm"
+                    data-project-repo="ecommerce-api"
+                  >
+                    <span>GitHub</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-primary button-sm"
+                    data-project-demo="ecommerce-api"
+                    hidden
+                  >
+                    <span>Live Demo</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project-card spotlight-card">
+              <div class="project-content">
+                <div class="project-top-row">
+                  <p class="project-type">Web Application</p>
+                  <span class="project-index" aria-hidden="true">02</span>
+                </div>
+                <h3 class="project-title">Weather Application</h3>
+                <p class="project-description">
+                  Responsive weather interface consuming an external API to
+                  deliver current conditions and upcoming forecast details.
+                </p>
+                <ul class="project-highlights">
+                  <li>Live weather data powered by WeatherAPI integration</li>
+                  <li>Current weather conditions and forecast breakdown</li>
+                  <li>
+                    Responsive layout built with HTML, CSS, and vanilla JS
+                  </li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <p class="project-stack" aria-label="Technologies used">
+                  HTML <span aria-hidden="true">·</span> CSS
+                  <span aria-hidden="true">·</span> JavaScript
+                  <span aria-hidden="true">·</span> WeatherAPI
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/avadhoot/weather-application"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-secondary button-sm"
+                    data-project-repo="weather-app"
+                  >
+                    <span>GitHub</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-primary button-sm"
+                    data-project-demo="weather-app"
+                    hidden
+                  >
+                    <span>Live Demo</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project-card spotlight-card">
+              <div class="project-content">
+                <div class="project-top-row">
+                  <p class="project-type">Command-Line Tool</p>
+                  <span class="project-index" aria-hidden="true">03</span>
+                </div>
+                <h3 class="project-title">Student Manager CLI</h3>
+                <p class="project-description">
+                  Lightweight command-line application for managing student
+                  records with reliable file-based JSON data storage.
+                </p>
+                <ul class="project-highlights">
+                  <li>
+                    Add, view, and delete student records directly from the
+                    terminal
+                  </li>
+                  <li>Persistent local JSON file read and write operations</li>
+                  <li>Clean modular command handling built with Node.js</li>
+                </ul>
+              </div>
+
+              <div class="project-footer">
+                <p class="project-stack" aria-label="Technologies used">
+                  Node.js <span aria-hidden="true">·</span> JavaScript
+                </p>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/avadhoot/student-manager-cli"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-secondary button-sm"
+                    data-project-repo="student-cli"
+                  >
+                    <span>GitHub</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button button-primary button-sm"
+                    data-project-demo="student-cli"
+                    hidden
+                  >
+                    <span>Live Demo</span>
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17 17 7"></path>
+                      <path d="M7 7h10v10"></path>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section
+        class="section section-bordered"
+        id="contact"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container" data-reveal>
+          <div class="contact-panel spotlight-card">
+            <div class="contact-glow" aria-hidden="true"></div>
+            <div class="contact-copy">
+              <p class="section-kicker">Get in Touch</p>
+              <h2 class="section-title" id="contact-heading">
+                Let's build something reliable together.
+              </h2>
+              <p class="contact-text">
+                Open to collaborating on backend projects, discussing REST APIs
+                and database design, or connecting about software development
+                opportunities.
+              </p>
+            </div>
+
+            <div class="contact-actions">
+              <div class="email-row">
+                <a
+                  href="mailto:avadhoot.dev@example.com"
+                  class="button button-primary button-glow"
+                  data-link="email"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                  <span data-email-text>avadhoot.dev@example.com</span>
+                </a>
+
+                <button
+                  type="button"
+                  class="button button-secondary"
+                  id="copy-email-btn"
+                  aria-label="Copy email address"
+                >
+                  Copy Email
+                </button>
+              </div>
+
+              <div class="contact-links">
+                <a
+                  href="https://github.com/avadhoot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                  data-link="github"
+                >
+                  <span>GitHub</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <span class="meta-separator" aria-hidden="true">·</span>
+                <a
+                  href="https://linkedin.com/in/avadhoot"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                  data-link="linkedin"
+                >
+                  <span>LinkedIn</span>
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7"></path>
+                    <path d="M7 7h10v10"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-identity">
+          <span class="footer-name">Avadhoot</span>
+          <span class="meta-separator" aria-hidden="true">·</span>
+          <p class="footer-copy">
+            &copy; <span id="current-year">2026</span> Avadhoot. All rights
+            reserved.
+          </p>
+        </div>
+
+        <div class="footer-actions">
+          <a
+            href="https://github.com/avadhoot"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            data-link="github"
+          >
+            GitHub
+          </a>
+          <a
+            href="https://linkedin.com/in/avadhoot"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            data-link="linkedin"
+          >
+            LinkedIn
+          </a>
+          <button
+            type="button"
+            class="back-to-top"
+            id="back-to-top"
+            aria-label="Back to top"
+          >
+            <span>Top</span>
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="m18 15-6-6-6 6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
