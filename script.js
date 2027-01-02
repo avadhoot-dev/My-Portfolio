@@ -16,9 +16,9 @@
      ======================================================================== */
   const PORTFOLIO_CONFIG = {
     contact: {
-      email: "avadhoot.dev@example.com",
-      github: "https://github.com/avadhoot",
-      linkedin: "https://linkedin.com/in/avadhoot",
+      email: "avadhootshriwant25@gmail.com",
+      github: "https://github.com/avadhoot-dev",
+      linkedin: "https://www.linkedin.com/in/avadhoot-shriwant/",
       resume: "./assets/Avadhoot_Resume.pdf",
     },
     projects: {
@@ -31,7 +31,7 @@
         demoUrl: "", // Add a valid https:// URL to display Live Demo button
       },
       "student-cli": {
-        repoUrl: "https://github.com/avadhoot/student-manager-cli",
+        repoUrl: "https://github.com/avadhoot-dev/Student-Manager-CLI",
         demoUrl: "", // CLI project: leave empty
       },
     },
